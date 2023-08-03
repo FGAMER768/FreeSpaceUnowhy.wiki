@@ -6,7 +6,7 @@ Dans ce wiki, vous allez apprendre à mettre à jour le logiciel FreeSpaceUnowhy
 
 Pour mettre à jour ce logiciel, vous devez : 
 
-- Vous rendre sur [ce lien](https://github.com/FGAMER768/FreeSpaceUnowhy/releases/latest) -> Remarque : si vous avez actuellement une version supérieure à la version 7.0, vous n'avez pas besoin de vous rendre sur le lien car cela est déjà disponible à partir du logiciel.
+- Vous rendre sur [ce lien](https://github.com/FGAMER768/FreeSpaceUnowhy/releases/latest).
 
 - Télécharger le ZIP
 
